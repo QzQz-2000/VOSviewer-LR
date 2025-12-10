@@ -1,0 +1,1193 @@
+label	replace by
+digital twin Digital Twin
+"Digital Twin" "Digital Twin"
+"Digital-twin" "Digital Twin"
+"Digital twinning" "Digital Twin"
+"digital twinning" "Digital Twin"
+digital-twin "Digital Twin"
+Digital-Twin "Digital Twin"
+"DIGITAL TWIN" "Digital Twin"
+"digital Twin" "Digital Twin"
+"Machine learning" "Machine Learning"
+"Machine Learning" "Machine Learning"
+"machine learning (ML)" "Machine Learning"
+Machine-learning "Machine Learning"
+"Machine Learning (ML)" "Machine Learning"
+"Machine learning (ML)" "Machine Learning"
+Machine-Learning "Machine Learning"
+ai "Artificial Intelligence"
+AI "Artificial Intelligence"
+"Artificial intelligence" "Artificial Intelligence"
+"Artificial Intelligence" "Artificial Intelligence"
+"artificial intelligence (AI)" "Artificial Intelligence"
+"Artificial Intelligence (AI)" "Artificial Intelligence"
+"Artificial intelligence (AI)" "Artificial Intelligence"
+"Artificial intelligent" "Artificial Intelligence"
+"Artifical Intelligence" "Artificial Intelligence"
+"artificial Intelligence" "Artificial Intelligence"
+"industry 4.0" "Industry 4.0"
+"Industrie 4.0" "Industry 4.0"
+Industry4.0 "Industry 4.0"
+"Industry 4.0/5.0" "Industry 4.0"
+"Industry 40" "Industry 4.0"
+"industry 40" "Industry 4.0"
+"Digital twins" "Digital Twins"
+"Digital Twins" "Digital Twins"
+Digital-twins "Digital Twins"
+"DIGITAL TWINS" "Digital Twins"
+"Deep learning" "Deep Learning"
+"Deep Learning" "Deep Learning"
+"Deep Q-learning" "Deep Learning"
+"DEEP LEARNING" "Deep Learning"
+E-Learning "Deep Learning"
+IIoT "Internet Of Things"
+IOT "Internet Of Things"
+IIOT "Internet Of Things"
+iot "Internet Of Things"
+IoT "Internet Of Things"
+"Internet of Things (IoT)" "Internet Of Things"
+"Internet of things" "Internet Of Things"
+"internet of things" "Internet Of Things"
+"Internet of things (IoT)" "Internet Of Things"
+Internet-of-Things "Internet Of Things"
+"internet of things (IoT)" "Internet Of Things"
+"Internet of everything" "Internet Of Things"
+"The Internet of Things" "Internet Of Things"
+Internet-of-things "Internet Of Things"
+"Internet Of Things" "Internet Of Things"
+"Internet of Things(IoT)" "Internet Of Things"
+"Internet of Everything" "Internet Of Things"
+"the Internet of Things" "Internet Of Things"
+blockchain Blockchain
+"block chain" Blockchain
+"Block chain" Blockchain
+metaverse Metaverse
+Meta-verse Metaverse
+simulation Simulation
+simulations Simulation
+co-simulation Simulation
+Co-simulation Simulation
+"Big data" "Big Data"
+"Big Data" "Big Data"
+"reinforcement learning" "Deep Reinforcement Learning"
+"Reinforcement learning" "Deep Reinforcement Learning"
+"Deep reinforcement learning" "Deep Reinforcement Learning"
+"Reinforcement Learning" "Deep Reinforcement Learning"
+"Deep Reinforcement Learning" "Deep Reinforcement Learning"
+"Digital twin (DT)" "Digital Twin"
+"Digital Twin (DT)" "Digital Twin"
+"Digital Twins (DT)" "Digital Twin"
+"digital twins (DTs)" "Digital Twin"
+"Digital Twins (DTs)" "Digital Twin"
+"Digital twins (DTs)" "Digital Twin"
+"Digital twins (DT-I)" "Digital Twin"
+"digital twins (DT)" "Digital Twin"
+HBIM Bim
+digitalization Digitalization
+Digitization Digitalization
+Digitalisation Digitalization
+digitization Digitalization
+digitalisation Digitalization
+sustainability Sustainability
+"smart manufacturing" "Smart Manufacturing"
+"Smart Manufacturing" "Smart Manufacturing"
+"predictive maintenance" "Predictive Maintenance"
+"Predictive Maintenance" "Predictive Maintenance"
+"proactive maintenance" "Predictive Maintenance"
+"Reactive maintenance" "Predictive Maintenance"
+"Preventive Maintenance" "Predictive Maintenance"
+"preventive maintenance" "Predictive Maintenance"
+"Preventive maintenance" "Predictive Maintenance"
+"Virtual reality" "Virtual Reality"
+"Virtual Reality" "Virtual Reality"
+"virtual reality (VR)" "Virtual Reality"
+"Virtual Reality (VR)" "Virtual Reality"
+"Virtual reality (VR)" "Virtual Reality"
+optimization Optimization
+Optimisation Optimization
+"additive manufacturing" "Additive Manufacturing"
+"Additive Manufacturing" "Additive Manufacturing"
+"Metal additive manufacturing" "Additive Manufacturing"
+"metal additive manufacturing" "Additive Manufacturing"
+"Metal Additive Manufacturing" "Additive Manufacturing"
+"Laser additive manufacturing" "Additive Manufacturing"
+automation Automation
+"Automation ML" Automation
+healthcare Healthcare
+"Health care" Healthcare
+"health care" Healthcare
+"Edge computing" "Edge Computing"
+"Edge Computing" "Edge Computing"
+"digital transformation" "Digital Transformation"
+"Digital Transformation" "Digital Transformation"
+"AI and digital transformation" "Digital Transformation"
+"data analytics" "Data Analytics"
+"Big data analytics" "Data Analytics"
+"Data Analytics" "Data Analytics"
+"big data analytics" "Data Analytics"
+"data analysis" "Data Analytics"
+"Big Data Analytics" "Data Analytics"
+"Data analysis" "Data Analytics"
+"Data and Analytics" "Data Analytics"
+"Big-data analytics" "Data Analytics"
+"Data Analysis" "Data Analytics"
+"augmented reality" "Augmented Reality"
+"Augmented Reality" "Augmented Reality"
+"Augmented Reality (AR)" "Augmented Reality"
+"augmented reality (AR)" "Augmented Reality"
+"Augmented reality (AR)" "Augmented Reality"
+"Anomaly detection" "Anomaly Detection"
+"Anomaly Detection" "Anomaly Detection"
+cybersecurity Cybersecurity
+"Cyber security" Cybersecurity
+"cyber security" Cybersecurity
+"Cyber Security" Cybersecurity
+Cyber-security Cybersecurity
+security Security
+"smart cities" "Smart City"
+"smart city" "Smart City"
+"Smart cities" "Smart City"
+"Smart City" "Smart City"
+"Smart Cities" "Smart City"
+"cyber-physical systems" "Cyber-Physical Systems"
+"Cyber-physical system" "Cyber-Physical Systems"
+"cyber-physical system" "Cyber-Physical Systems"
+"Cyber-Physical Systems" "Cyber-Physical Systems"
+"Cyber physical systems" "Cyber-Physical Systems"
+"Cyber Physical Systems" "Cyber-Physical Systems"
+"Cyber Physical System" "Cyber-Physical Systems"
+"Cyber-Physical System" "Cyber-Physical Systems"
+"cyber-physical systems (CPS)" "Cyber-Physical Systems"
+"Cyber physical system" "Cyber-Physical Systems"
+"Cyber–physical systems" "Cyber-Physical Systems"
+"cyber physical system" "Cyber-Physical Systems"
+"Cyber-physical system (CPS)" "Cyber-Physical Systems"
+"cyber–physical system" "Cyber-Physical Systems"
+"Human-Cyber-Physical System" "Cyber-Physical Systems"
+"human-cyber-physical systems" "Cyber-Physical Systems"
+"Human-cyber-physical system" "Cyber-Physical Systems"
+"cyber physical systems" "Cyber-Physical Systems"
+"Computer vision" "Computer Vision"
+"Computer Vision" "Computer Vision"
+"Transfer learning" "Transfer Learning"
+"Transfer Learning" "Transfer Learning"
+"Deep transfer learning" "Transfer Learning"
+"deep transfer learning" "Transfer Learning"
+"Structural health monitoring" "Structural Health Monitoring"
+"Structural Health Monitoring" "Structural Health Monitoring"
+"structural health monitoring (SHM)" "Structural Health Monitoring"
+"Structural Health Monitoring (SHM)" "Structural Health Monitoring"
+"Structural Monitoring" "Structural Health Monitoring"
+"Cloud computing" "Cloud Computing"
+"Cloud Computing" "Cloud Computing"
+"Cloud computing (CC)" "Cloud Computing"
+robotics Robotics
+Robots Robotics
+robots Robotics
+"Fault diagnosis" "Fault Diagnosis"
+"Fault Diagnosis" "Fault Diagnosis"
+"Federated learning" "Federated Learning"
+"Federated Learning" "Federated Learning"
+"federated learning (FL)" "Federated Learning"
+"Resource allocation" "Resource Allocation"
+"Resource Allocation" "Resource Allocation"
+"3D Reconstruction" "3D Reconstruction"
+"3d reconstruction" "3D Reconstruction"
+"generative AI" "Generative Ai"
+manufacturing Manufacturing
+Remanufacturing Manufacturing
+biomanufacturing Manufacturing
+Sensors Sensors
+sensor Sensors
+Sensor Sensors
+"supply chain" "Supply Chain"
+"Supply Chain" "Supply Chain"
+"Precision medicine" "Precision Medicine"
+"Personalized medicine" "Personalized Medicine"
+"Personalized Medicine" "Personalized Medicine"
+"Neural networks" "Neural Networks"
+"Neural Networks" "Neural Networks"
+"Deep neural network" "Neural Networks"
+"deep neural networks" "Neural Networks"
+"Deep neural networks" "Neural Networks"
+"Deep Neural Networks" "Neural Networks"
+Deep-Neural-Network "Neural Networks"
+"deep neural network" "Neural Networks"
+"BP neural network" "Neural Networks"
+"Extended reality" "Extended Reality"
+"Extended Reality" "Extended Reality"
+"eXtended Reality" "Extended Reality"
+"Extended Reality (XR)" "Extended Reality"
+"Extended reality (XR)" "Extended Reality"
+data-driven Data-Driven
+"Data driven" Data-Driven
+Monitoring Monitoring
+Covid-19 Covid-19
+"Asset administration shell" "Asset Administration Shell"
+"Intelligent manufacturing" "Intelligent Manufacturing"
+"Intelligent Manufacturing" "Intelligent Manufacturing"
+"Intelligent manufacturing systems" "Intelligent Manufacturing"
+resilience Resilience
+Resiliency Resilience
+privacy Privacy
+"Smart Factory" "Smart Factory"
+"smart factory" "Smart Factory"
+"smart factories" "Smart Factory"
+"Smart factories" "Smart Factory"
+"Industrial Internet of Things (IIoT)" "Industrial Internet Of Things"
+"industrial internet of things" "Industrial Internet Of Things"
+"industrial Internet of Things (IIoT)" "Industrial Internet Of Things"
+"Industrial internet of things" "Industrial Internet Of Things"
+"Industrial internet of things (IIoT)" "Industrial Internet Of Things"
+"industrial Internet of Things" "Industrial Internet Of Things"
+"Social Internet of Things" "Industrial Internet Of Things"
+"industrial internet of things (IIoT)" "Industrial Internet Of Things"
+"Industrial Internet of things (IIoT)" "Industrial Internet Of Things"
+"Neural network" "Neural Network"
+"Neural Network" "Neural Network"
+"Remote sensing" "Remote Sensing"
+"Remote Sensing" "Remote Sensing"
+lidar Lidar
+Lidar Lidar
+"3D Printing" "3D Printing"
+"climate change" "Climate Change"
+UAVs Uav
+maintenance Maintenance
+classification Classification
+"Energy efficiency" "Energy Efficiency"
+"Energy Efficiency" "Energy Efficiency"
+"Digital Twin Technology" "Digital Twin Technology"
+"digital twin technology" "Digital Twin Technology"
+"Digital technology" "Digital Twin Technology"
+"digital technology" "Digital Twin Technology"
+"digital twin technologies" "Digital Twin Technology"
+ontology Ontology
+Oncology Ontology
+oncology Ontology
+"Artificial neural networks" "Artificial Neural Network"
+"artificial neural network" "Artificial Neural Network"
+"artificial neural networks" "Artificial Neural Network"
+"Artificial Neural Networks" "Artificial Neural Network"
+"Artificial Neural Network" "Artificial Neural Network"
+"convolutional neural network" "Convolutional Neural Network"
+"Convolutional neural networks" "Convolutional Neural Network"
+"convolutional neural networks" "Convolutional Neural Network"
+"Convolutional Neural Network" "Convolutional Neural Network"
+"Convolutional Neural Networks" "Convolutional Neural Network"
+"convolutional neural network (CNN)" "Convolutional Neural Network"
+"Convolutional Neural Network (CNN)" "Convolutional Neural Network"
+"object detection" "Object Detection"
+"Object Detection" "Object Detection"
+"3D object detection" "Object Detection"
+"condition monitoring" "Condition Monitoring"
+"Condition Monitoring" "Condition Monitoring"
+Prediction Prediction
+"Semantic segmentation" "Semantic Segmentation"
+"Semantic Segmentation" "Semantic Segmentation"
+reliability Reliability
+"Fault Detection" "Fault Detection"
+"Fault detection" "Fault Detection"
+"Fall Detection" "Fault Detection"
+Modeling Modeling
+"Smart Grid" "Smart Grid"
+"smart grid" "Smart Grid"
+"Smart grids" "Smart Grid"
+"Smart Grids" "Smart Grid"
+"smart grids" "Smart Grid"
+"digital shadow" "Digital Shadow"
+"Digital Shadow" "Digital Shadow"
+"knowledge graph" "Knowledge Graph"
+"Knowledge Graph" "Knowledge Graph"
+"Knowledge graphs" "Knowledge Graph"
+"Knowledge Graphs" "Knowledge Graph"
+"literature review" "Literature Review"
+"Digital health" "Digital Health"
+"Digital Healthcare" "Digital Health"
+"Digital Health" "Digital Health"
+"Synthetic Data" "Synthetic Data"
+"Synthetic data" "Synthetic Data"
+"Synthetic dataset" "Synthetic Data"
+"synthetic dataset" "Synthetic Data"
+interoperability Interoperability
+interpretability Interoperability
+Interpretability Interoperability
+"data mining" "Data Mining"
+"Data Mining" "Data Mining"
+Forecasting Forecasting
+"circular economy" "Circular Economy"
+"Circular Economy" "Circular Economy"
+scheduling Scheduling
+"energy management" "Energy Management"
+"Energy Management" "Energy Management"
+"Point clouds" "Point Cloud"
+"Point cloud" "Point Cloud"
+"point clouds" "Point Cloud"
+"Point Cloud" "Point Cloud"
+"3D point cloud" "Point Cloud"
+"Point Clouds" "Point Cloud"
+technology Technology
+Technologies Technology
+technologies Technology
+"mixed reality" "Mixed Reality"
+"Mixed Reality" "Mixed Reality"
+"Real-Time Monitoring" "Real-Time Monitoring"
+"Real-time monitoring" "Real-Time Monitoring"
+"Real-time Monitoring" "Real-Time Monitoring"
+cloud Cloud
+"Data science" "Data Science"
+"Data Science" "Data Science"
+"building information modeling" "Building Information Modeling"
+"Building Information Modelling (BIM)" "Building Information Modeling"
+"Building Information Modeling (BIM)" "Building Information Modeling"
+"Building information modelling" "Building Information Modeling"
+"Building Information Modeling" "Building Information Modeling"
+"Building information modeling (BIM)" "Building Information Modeling"
+"building information modeling (BIM)" "Building Information Modeling"
+"Building Information Modelling" "Building Information Modeling"
+"building information modelling" "Building Information Modeling"
+"building information modelling (BIM)" "Building Information Modeling"
+"Building information model" "Building Information Modeling"
+"deep reinforcement learning (DRL)" "Deep Reinforcement Learning (Drl)"
+"Deep Reinforcement Learning (DRL)" "Deep Reinforcement Learning (Drl)"
+education Education
+Control Control
+"bibliometric analysis" "Bibliometric Analysis"
+Safety Safety
+"Graph neural network" "Graph Neural Networks"
+"Graph Neural Networks" "Graph Neural Networks"
+"graph neural network" "Graph Neural Networks"
+"Graph Neural Network" "Graph Neural Networks"
+"Graph neural networks" "Graph Neural Networks"
+"Generative Artificial Intelligence" "Generative Artificial Intelligence"
+"Generative artificial intelligence" "Generative Artificial Intelligence"
+transformer Transformer
+transformers Transformer
+Transformers Transformer
+"explainable AI" "Explainable Ai"
+Agriculture Agriculture
+"Renewable energy" "Renewable Energy"
+"Renewable Energy" "Renewable Energy"
+review Review
+"Unmanned aerial vehicle" "Unmanned Aerial Vehicle"
+"unmanned aerial vehicle (UAV)" "Unmanned Aerial Vehicle"
+"Unmanned Aerial Vehicle (UAV)" "Unmanned Aerial Vehicle"
+"Unmanned Aerial Vehicles" "Unmanned Aerial Vehicle"
+"Unmanned aerial vehicle (UAV)" "Unmanned Aerial Vehicle"
+"unmanned aerial vehicles (UAVs)" "Unmanned Aerial Vehicle"
+"Decision support systems" "Decision Support System"
+"decision support system" "Decision Support System"
+"Decision support system" "Decision Support System"
+"decision support systems" "Decision Support System"
+"Decision Support System (DSS)" "Decision Support System"
+"Decision-support system" "Decision Support System"
+"Decision support system (DSS)" "Decision Support System"
+framework Framework
+"Computational fluid dynamics" "Computational Fluid Dynamics"
+"Computational Fluid Dynamics (CFD)" "Computational Fluid Dynamics"
+"Precision agriculture" "Precision Agriculture"
+"Precision Agriculture" "Precision Agriculture"
+"decision support" "Decision Support"
+"Decision Support" "Decision Support"
+Decision-support "Decision Support"
+"data-driven model" "Data-Driven Modeling"
+"Data-driven model" "Data-Driven Modeling"
+"Data-driven models" "Data-Driven Modeling"
+"data-driven models" "Data-Driven Modeling"
+"Data-driven modelling" "Data-Driven Modeling"
+"Data-Driven Model" "Data-Driven Modeling"
+"data-driven modeling" "Data-Driven Modeling"
+"data-driven modelling" "Data-Driven Modeling"
+"Data-Driven Modelling" "Data-Driven Modeling"
+"Digital technologies" "Digital Technologies"
+"Design optimization" "Bayesian Optimization"
+"design optimization" "Bayesian Optimization"
+"uncertainty quantification" "Uncertainty Quantification"
+"Uncertainty Quantification" "Uncertainty Quantification"
+"remaining useful life" "Remaining Useful Life"
+"remaining useful life (RUL)" "Remaining Useful Life"
+"asset management" "Asset Management"
+"Asset Management" "Asset Management"
+"Road Asset Management" "Asset Management"
+"Waste management" "Asset Management"
+"Waste Management" "Asset Management"
+visualization Visualization
+Virtualization Visualization
+Cancer Cancer
+energy Energy
+"Decision making" Decision-Making
+Decision-making Decision-Making
+"decision making" Decision-Making
+Decision-Making Decision-Making
+"Decision Making" Decision-Making
+"urban planning" "Urban Planning"
+"Urban Planning" "Urban Planning"
+"discrete event simulation" "Discrete Event Simulation"
+"discrete-event simulation" "Discrete Event Simulation"
+"predictive analytics" "Predictive Analytics"
+"Predictive analytics" "Predictive Analytics"
+"Predictive analysis" "Predictive Analytics"
+"predictive analysis" "Predictive Analytics"
+"construction industry" "Construction Industry"
+photogrammetry Photogrammetry
+Ethics Ethics
+"Human Digital Twin" "Human Digital Twin"
+"Human digital twin" "Human Digital Twin"
+"Urban digital twin" "Human Digital Twin"
+"Urban Digital Twin" "Human Digital Twin"
+"Urban digital twins" "Human Digital Twin"
+"human digital twins" "Human Digital Twin"
+"urban digital twin" "Human Digital Twin"
+"human digital twin (HDT)" "Human Digital Twin"
+"digital twin model" "Digital Twin Model"
+"Digital twin modeling" "Digital Twin Model"
+"Digital Twin Model" "Digital Twin Model"
+"Digital Twin Modeling" "Digital Twin Model"
+"digital twin modeling tools" "Digital Twin Model"
+"Deep learning (DL)" "Deep Learning (Dl)"
+"Deep learning model" "Deep Learning (Dl)"
+"Deep Learning (DL)" "Deep Learning (Dl)"
+"Supply Chain Management" "Supply Chain Management"
+"Supply chain management" "Supply Chain Management"
+"generative adversarial network" "Generative Adversarial Networks"
+"Generative adversarial network" "Generative Adversarial Networks"
+"Generative Adversarial Networks" "Generative Adversarial Networks"
+"generative adversarial network (GAN)" "Generative Adversarial Networks"
+"Generative Adversarial Network (GAN)" "Generative Adversarial Networks"
+"Generative adversarial networks" "Generative Adversarial Networks"
+"mobile edge computing" "Mobile Edge Computing"
+"mobile edge computing (MEC)" "Mobile Edge Computing"
+"Mobile Edge Computing" "Mobile Edge Computing"
+"society 5.0" "Society 5.0"
+microgrid Microgrid
+microgrids Microgrid
+Microgrids Microgrid
+"System identification" "System Identification"
+"Data fusion" "Data Fusion"
+"Data Fusion" "Data Fusion"
+"Emerging Technologies" "Emerging Technologies"
+"Emerging technologies" "Emerging Technologies"
+railway Railway
+Railways Railway
+clustering Clustering
+"modeling and simulation" "Modeling And Simulation"
+"Modeling and Simulation" "Modeling And Simulation"
+"Modelling and simulation" "Modeling And Simulation"
+modelling Modelling
+"3D modeling" Modelling
+"3D modelling" Modelling
+"data management" "Data Management"
+"Data Management" "Data Management"
+"Big Data Management" "Data Management"
+"facility management" "Facility Management"
+"Facility Management" "Facility Management"
+"Facilities management" "Facility Management"
+"Domain adaptation" "Domain Adaptation"
+"Energy consumption" "Energy Consumption"
+"image processing" "Image Processing"
+"Image Processing" "Image Processing"
+innovation Innovation
+architecture Architecture
+digital Digital
+"Quantum Computing" "Quantum Computing"
+"Electric vehicle" "Electric Vehicle"
+"Electric Vehicle" "Electric Vehicle"
+"Electric vehicles" "Electric Vehicle"
+"electric vehicles" "Electric Vehicle"
+"Process optimization" "Process Optimization"
+"Process Optimization" "Process Optimization"
+"Large Language Model" "Large Language Models"
+"large language model" "Large Language Models"
+"Large Language Models" "Large Language Models"
+"large language models (LLM)" "Large Language Models"
+"Large language models" "Large Language Models"
+"sustainable development" "Sustainable Development"
+"Sustainable Development Goals" "Sustainable Development"
+"Sustainable Development" "Sustainable Development"
+"Sustainable development goals" "Sustainable Development"
+"sustainable urban development" "Sustainable Development"
+"digital manufacturing" "Digital Manufacturing"
+"Digital manufacturing (DM)" "Digital Manufacturing"
+"Digital Manufacturing" "Digital Manufacturing"
+"Virtual manufacturing" "Digital Manufacturing"
+"Digital manufacturing system" "Digital Manufacturing"
+"Internet of Vehicles (IoV)" "Internet Of Vehicles"
+"internet of vehicles" "Internet Of Vehicles"
+"Internet of vehicles (IoV)" "Internet Of Vehicles"
+"Surrogate model" "Surrogate Modeling"
+"surrogate models" "Surrogate Modeling"
+"surrogate model" "Surrogate Modeling"
+"Surrogate Model" "Surrogate Modeling"
+"Surrogate models" "Surrogate Modeling"
+"Surrogate modelling" "Surrogate Modeling"
+"surrogate modeling" "Surrogate Modeling"
+"Unsupervised learning" "Supervised Learning"
+"unsupervised learning" "Supervised Learning"
+"supervised learning" "Supervised Learning"
+cGAN Gan
+"smart healthcare" "Smart Healthcare"
+"Smart Healthcare" "Smart Healthcare"
+"Numerical simulation" "Numerical Simulation"
+"numerical simulations" "Numerical Simulation"
+"Random forest" "Random Forest"
+"random forest" "Random Forest"
+"Random Forests" "Random Forest"
+"random forests" "Random Forest"
+"Data Integration" "Data Integration"
+"Data integration" "Data Integration"
+"Smart Building" "Smart Building"
+"smart buildings" "Smart Building"
+"smart building" "Smart Building"
+"Smart Buildings" "Smart Building"
+"Smart buildings" "Smart Building"
+"Construction 4.0" Construction
+construction Construction
+"construction 4.0" Construction
+"Data augmentation" "Data Augmentation"
+"Data Augmentation" "Data Augmentation"
+"smart farming" "Smart Farming"
+"built environment" "Built Environment"
+"BIM environment" "Built Environment"
+"Data visualization" "Data Visualization"
+"Data Visualization" "Data Visualization"
+"3D visualization" "Data Visualization"
+"Data visualisation" "Data Visualization"
+"data visualisation" "Data Visualization"
+infrastructure Infrastructure
+"IT infrastructure" Infrastructure
+"Autonomous vehicles" "Autonomous Vehicles"
+"Autonomous Vehicles" "Autonomous Vehicles"
+"Process Control" "Process Control"
+"Process control" "Process Control"
+"Computation offloading" "Computation Offloading"
+"damage identification" "Damage Identification"
+"semantic communications" "Semantic Communication"
+"Semantic communication" "Semantic Communication"
+"Multi-objective optimization" "Multi-Objective Optimization"
+analytics Analytics
+uncertainty Uncertainty
+"Smart Agriculture" "Smart Agriculture"
+"smart agriculture" "Smart Agriculture"
+"smart horticulture" "Smart Agriculture"
+Prognosis Prognostics
+algorithms Algorithm
+Algorithm Algorithm
+Algorithms Algorithm
+"network digital twin" "Network Digital Twin"
+"Network digital twin" "Network Digital Twin"
+"Wind Turbine" "Wind Turbine"
+"wind turbine" "Wind Turbine"
+telemedicine Telemedicine
+"complex system" "Complex Systems"
+"Complex systems" "Complex Systems"
+"Complex system" "Complex Systems"
+"Machine vision" "Machine Vision"
+Segmentation Segmentation
+"Mathematical modeling" "Mathematical Modeling"
+"mathematical model" "Mathematical Modeling"
+"industrial metaverse" "Industrial Metaverse"
+"Industrial metaverse" "Industrial Metaverse"
+"Enabling technology" "Enabling Technologies"
+"enabling technologies" "Enabling Technologies"
+"Enabling Technologies" "Enabling Technologies"
+"Human-robot collaboration" "Human-Robot Collaboration"
+"Human-Robot Collaboration" "Human-Robot Collaboration"
+"Human–robot collaboration" "Human-Robot Collaboration"
+"human robot collaboration" "Human-Robot Collaboration"
+"natural language processing" "Natural Language Processing"
+"Natural Language Processing" "Natural Language Processing"
+"Model predictive control" "Model Predictive Control"
+"Model Predictive Control" "Model Predictive Control"
+"Predictive control" "Model Predictive Control"
+"Gaussian processes" "Gaussian Process"
+"Time series" "Time Series"
+Time-series "Time Series"
+"Signal processing" "Signal Processing"
+"Mineral processing" "Signal Processing"
+"defect detection" "Defect Detection"
+"Defect Detection" "Defect Detection"
+"Digital twin network" "Digital Twin Network"
+"Digital twin framework" "Digital Twin Network"
+"Digital Twin Network" "Digital Twin Network"
+"finite element analysis" "Finite Element Analysis"
+"smart campus" "Smart Campus"
+trust Trust
+"Data Collection" "Data Collection"
+OPC-UA "Opc Ua"
+"Smart Contract" "Smart Contracts"
+"Smart Contracts" "Smart Contracts"
+"Smart contract" "Smart Contracts"
+"smart contract" "Smart Contracts"
+"Healthcare 5.0" "Healthcare 4.0"
+"Smart home" "Smart Home"
+"smart homes" "Smart Home"
+"Smart Homes" "Smart Home"
+Sensing Sensing
+"intelligent transportation" "Intelligent Transportation System"
+"intelligent transportation systems" "Intelligent Transportation System"
+"Intelligent Transportation Systems" "Intelligent Transportation System"
+"Intelligent Transport Systems" "Intelligent Transportation System"
+"Intelligent transportation" "Intelligent Transportation System"
+"Autonomous driving" "Autonomous Driving"
+"Human-machine interface" "Human-Machine Interaction"
+"human-machine interface" "Human-Machine Interaction"
+"Digital Thread" "Digital Thread"
+"digital thread" "Digital Thread"
+edge Edge
+"process industry" "Process Industry"
+"Process Industry" "Process Industry"
+Web3.0 "Web 3.0"
+"Power systems" "Power System"
+"power systems" "Power System"
+"Power system" "Power System"
+"Resource management" "Resource Management"
+"Life cycle" "Life Cycle"
+Lifecycle "Life Cycle"
+Life-cycle "Life Cycle"
+lifecycle "Life Cycle"
+"Smart sensors" "Smart Sensors"
+"Damage detection" "Damage Detection"
+Building Buildings
+building Buildings
+training Training
+"risk management" "Risk Management"
+"Risk Management" "Risk Management"
+diagnosis Diagnostics
+Diagnosis Diagnostics
+"Digital Engineering" "Digital Engineering"
+"digital engineering" "Digital Engineering"
+"Data engineering" "Digital Engineering"
+"hybrid model" "Hybrid Models"
+"Hybrid modeling" "Hybrid Models"
+"Hybrid modelling" "Hybrid Models"
+"hybrid models" "Hybrid Models"
+"Hybrid Modelling" "Hybrid Models"
+"Hybrid Modeling" "Hybrid Models"
+"Hybrid model" "Hybrid Models"
+"hybrid modelling" "Hybrid Models"
+"Bayesian networks" "Bayesian Network"
+"Bayesian Networks" "Bayesian Network"
+"artificial intelligence of things" "Artificial Intelligence Of Things"
+"Artificial Intelligence of Things" "Artificial Intelligence Of Things"
+"Lithium-ion battery" "Lithium-Ion Battery"
+"lithium-ion batteries" "Lithium-Ion Battery"
+"Lithium-ion batteries" "Lithium-Ion Battery"
+"linear regression" "Linear Regression"
+"motion control" "Motion Control"
+health Health
+eHealth Health
+ehealth Health
+survey Survey
+"Recurrent neural network" "Recurrent Neural Network"
+"recurrent neural networks" "Recurrent Neural Network"
+"recurrent neural network (RNN)" "Recurrent Neural Network"
+"Recurrent Neural Network (RNN)" "Recurrent Neural Network"
+"Recurrent Neural Network" "Recurrent Neural Network"
+"Recurrent Neural Networks" "Recurrent Neural Network"
+"System design" "System Design"
+"machine learning algorithms" "Machine Learning Algorithms"
+synchronization Synchronization
+Avatar Avatars
+avatar Avatars
+"multiagent deep reinforcement learning (DRL)" "Multi-Agent Deep Reinforcement Learning"
+"multi-agent reinforcement learning" "Multi-Agent Deep Reinforcement Learning"
+Autoencoder Autoencoders
+"systematic literature review (SLR)" "Systematic Literature Review"
+"Systematic literature review" "Systematic Literature Review"
+"Systematic literature review (SLR)" "Systematic Literature Review"
+"Manufacturing system" "Manufacturing Systems"
+"Manufacturing systems" "Manufacturing Systems"
+"smart manufacturing systems" "Manufacturing Systems"
+"smart manufacturing system" "Manufacturing Systems"
+"Manufacturing Systems" "Manufacturing Systems"
+Models Model
+models Model
+Model Model
+"information management" "Information Management"
+inspection Inspection
+"Synthetic data generation" "Synthetic Data Generation"
+"Simulation Modeling" "Simulation Modeling"
+"simulation modeling tools" "Simulation Modeling"
+"simulation modelling" "Simulation Modeling"
+"Proximal policy optimization" "Proximal Policy Optimization"
+"Proximal Policy Optimization (PPO)" "Proximal Policy Optimization"
+"Data Processing" "Data Processing"
+"data processing" "Data Processing"
+"Drug development" "Drug Development"
+performance Performance
+"model calibration" "Model Calibration"
+communication Communication
+communications Communication
+collaboration Collaboration
+"immersive technology" "Immersive Technologies"
+"Immersive technologies" "Immersive Technologies"
+autonomy Autonomy
+"genetic algorithm" "Genetic Algorithm"
+"genetic algorithms" "Genetic Algorithm"
+"supply chain resilience" "Supply Chain Resilience"
+"industrial internet" "Industrial Internet"
+"Industrial internet" "Industrial Internet"
+"industrial Internet" "Industrial Internet"
+"Process modelling" "Process Modeling"
+"process simulation" "Process Simulation"
+"Parameter estimation" "Parameter Estimation"
+"Parameter optimization" "Parameter Estimation"
+"Soft sensors" "Iot Sensors"
+"Soft sensor" "Iot Sensors"
+"Soft Sensor" "Iot Sensors"
+"soft sensor" "Iot Sensors"
+"finite element method" "Finite Element Method"
+"Finite Element Method" "Finite Element Method"
+"finite element method (FEM)" "Finite Element Method"
+unity Unity
+"Remote monitoring" "Remote Monitoring"
+"long short-term memory" "Long Short-Term Memory (Lstm)"
+"long-short-term memory" "Long Short-Term Memory (Lstm)"
+"Long short-term memory" "Long Short-Term Memory (Lstm)"
+drone Drones
+Drones Drones
+"Object Recognition" "Object Recognition"
+Teleoperation Teleoperation
+"Gaussian Process Regression" "Gaussian Process Regression"
+data Data
+"Energy Optimization" "Energy Optimization"
+"information security" "Information Security"
+"Quality control" "Quality Control"
+"Quality Control" "Quality Control"
+"Human machine collaboration" "Human-Machine Collaboration"
+"knowledge management" "Knowledge Management"
+SDG Sdgs
+"Systems engineering" "Systems Engineering"
+"industrial IoT" "Industrial Iot"
+"Pose Estimation" "Pose Estimation"
+"power estimation" "Pose Estimation"
+"Generative models" "Generative Models"
+"support vector machine" "Support Vector Machine"
+"Support vector machines" "Support Vector Machine"
+"Food industry" "Food Industry"
+"information systems" "Information Systems"
+"Open RAN" "Open Ran"
+"performance evaluation" "Performance Evaluation"
+"Reduced order models" "Reduced Order Model"
+"reduced order model" "Reduced Order Model"
+"Reduced-order model" "Reduced Order Model"
+"Reduced order modeling" "Reduced Order Model"
+"Reduced Order Modelling" "Reduced Order Model"
+"reduced-order model" "Reduced Order Model"
+"Real-time systems" "Real-Time Systems"
+"Risk assessment" "Risk Assessment"
+Photovoltaic Photovoltaic
+Photovoltaics Photovoltaic
+"Network architecture" "Network Architecture"
+Applications Application
+application Application
+"System architecture" "System Architecture"
+"system architecture" "System Architecture"
+"Earth Observation" "Earth Observation"
+"earth observation" "Earth Observation"
+"engineering education" "Engineering Education"
+"cloud manufacturing" "Cloud Manufacturing"
+"Cloud Manufacturing" "Cloud Manufacturing"
+"geometric deep learning" "Geometric Deep Learning"
+"Supply Chain Optimization" "Supply Chain Optimization"
+AECO Aec
+"Sensor networks" "Sensor Network"
+"sensor networks" "Sensor Network"
+challenges Challenges
+challenge Challenges
+Interaction Integration
+integration Integration
+"Multiscale modelling" "Multiscale Modeling"
+"Multiscale modeling" "Multiscale Modeling"
+"Data-Driven Decision Making" "Data-Driven Decision Making"
+"Systematic review" "Systematic Review"
+Taxonomy Taxonomy
+"multiple sclerosis" "Multiple Sclerosis"
+"Multiple Sclerosis" "Multiple Sclerosis"
+scan-to-BIM Scan-To-Bim
+"solar energy" "Solar Energy"
+"Feature fusion" "Feature Fusion"
+database Database
+Medicine Medicine
+"wireless network" "Wireless Network"
+"wireless networks" "Wireless Network"
+machining Machining
+Micro-services Microservices
+microservices Microservices
+micro-services Microservices
+"Computational modeling" "Computational Modelling"
+"Computational design" "Computational Modelling"
+"Computational modelling" "Computational Modelling"
+"virtual model" "Virtual Model"
+"virtual modeling" "Virtual Model"
+"Active Learning" "Active Learning"
+"Active learning" "Active Learning"
+"Adaptive Learning" "Active Learning"
+"Human-Computer Interaction" "Human-Computer Interaction"
+"Human computer interaction" "Human-Computer Interaction"
+"human–computer interaction" "Human-Computer Interaction"
+"Human–computer interaction" "Human-Computer Interaction"
+"human-computer interaction" "Human-Computer Interaction"
+"Agriculture 5.0" "Agriculture 4.0"
+"particle swarm optimization (PSO)" "Particle Swarm Optimization"
+"Particle swarm optimization" "Particle Swarm Optimization"
+"Health monitoring" "Health Monitoring"
+"intrusion detection systems (IDS)" "Intrusion Detection System"
+wearable Wearables
+accuracy Accuracy
+"Fog computing" "Fog Computing"
+"bridge engineering" "Bridge Engineering"
+"Cultural Heritage" "Cultural Heritage"
+Testbed Testbed
+Robot Robot
+"Product design" "Product Design"
+"model updating" "Model Updating"
+"Intelligent control" "Intelligent Control"
+"instance segmentation" "Instance Segmentation"
+ray-tracing "Ray Tracing"
+"Ray tracing" "Ray Tracing"
+"situational awareness" "Situation Awareness"
+"Situational Awareness" "Situation Awareness"
+"situation awareness (SA)" "Situation Awareness"
+"Data model" "Data Model"
+"Lifecycle Management" "Life Cycle Management"
+"Traffic Prediction" "Traffic Prediction"
+"Traffic prediction" "Traffic Prediction"
+Human-in-the-loop "Human In The Loop"
+Explainability Explainability
+"model order reduction" "Model Order Reduction"
+"Model order reduction" "Model Order Reduction"
+"Time-Series Analysis" "Time Series Analysis"
+"human-robot interaction" "Human-Robot Interaction"
+"data quality" "Data Quality"
+"Data Quality" "Data Quality"
+"image recognition tools" "Image Recognition"
+"Information fusion" "Information Fusion"
+"RAMI 4.0" Rami4.0
+"Sustainable manufacturing" "Sustainable Manufacturing"
+"sustainable manufacturing" "Sustainable Manufacturing"
+"Sustainable smart manufacturing" "Sustainable Manufacturing"
+simulator Simulator
+"Generative Design" "Generative Design"
+logistics Logistics
+Cobots Cobots
+Efficiency Efficiency
+Management Management
+"Scientific machine learning" "Scientific Machine Learning"
+"digital twin networks" "Digital Twin Network (Dtn)"
+"autonomous systems" "Autonomous Systems"
+"wireless communications" "Wireless Communication"
+"machine tools" "Machine Tool"
+validation Validation
+"case study" "Case Study"
+"Case Study" "Case Study"
+"AI and machine learning" "Bayesian Machine Learning"
+"real-time simulation" "Real-Time Simulation"
+"Mental Health" "Mental Health"
+"online learning" "Online Learning"
+vibration Vibration
+"Advanced Manufacturing" "Advanced Manufacturing"
+"Semantic web" "Semantic Web"
+"Internet of Medical Things (IoMT)" "Internet Of Medical Things"
+"internet of medical things" "Internet Of Medical Things"
+"autonomous control" "Autonomous Control"
+Ontologies Ontologies
+fintech Fintech
+"Virtual Twin" "Virtual Twin"
+"Virtual twin" "Virtual Twin"
+"computational methods" "Computational Models"
+"real-time prediction" "Real-Time Prediction"
+"Water quality management" "Quality Management"
+"quality management" "Quality Management"
+"continuous biomanufacturing" "Continuous Manufacturing"
+"mobile network" "Mobile Networks"
+"Mobile networks" "Mobile Networks"
+intelligence Intelligent
+Intelligence Intelligent
+"Urban resilience" "Urban Resilience"
+traceability Traceability
+"Fault analysis" "Fault Analysis"
+Satellites Satellite
+"Virtual testing" "Virtual Testing"
+"wind energy" "Wind Energy"
+"process monitoring" "Process Monitoring"
+"In-process monitoring" "Process Monitoring"
+"predictive modeling" "Predictive Model"
+"prediction model" "Predictive Model"
+Batteries Battery
+"Cloud-edge collaboration" "Edge Collaboration"
+"Cloud–edge collaboration" "Edge Collaboration"
+"cloud edge collaboration" "Edge Collaboration"
+NFTs Nft
+"Digital farming" "Digital Farming"
+"Industrial Control Systems" "Industrial Control Systems"
+"foundation model" "Foundation Model"
+"foundation models" "Foundation Model"
+"Big data platform" "Big Data Platform"
+"big data platform" "Big Data Platform"
+"data platform" "Big Data Platform"
+"Human intelligence" "Urban Intelligence"
+"Resource Optimization" "Resource Optimization"
+"product lifecycle management" "Product Lifecycle Management"
+authentication Authentication
+"manufacturing process" "Manufacturing Processes"
+standards Standards
+"Product Lifecycle" "Product Life Cycle"
+"Product lifecycle" "Product Life Cycle"
+"3D Building Modeling" "3D Building Models"
+Food Flood
+Flood Flood
+"Digital models" "Digital Model"
+"Digital Models" "Digital Model"
+"digital model" "Digital Model"
+"digital models" "Digital Model"
+"operation and maintenance" "Operation And Maintenance"
+"Energy Management System" "Battery Management System"
+"Battery management systems" "Battery Management System"
+"Energy savings" "Energy Saving"
+"Heat transfer" "Heat Transfer"
+"Multi-agent systems" "Multi-Agent System"
+"industrial revolution" "Industrial Revolution"
+"Industrial Revolution" "Industrial Revolution"
+"Edge intelligence" "Edge Intelligence"
+"cognitive digital twin" "Cognitive Digital Twin"
+"Cognitive digital twin" "Cognitive Digital Twin"
+"intelligent decision-making" "Intelligent Decision"
+"Laser Powder Bed Fusion" "Laser Powder Bed Fusion"
+"Powder Bed Fusion" "Laser Powder Bed Fusion"
+"state estimation" "State Estimation"
+"key technologies" "Key Technology"
+"Feature engineering" "Feature Engineering"
+"feature engineering" "Feature Engineering"
+"gas turbine" "Gas Turbine"
+"Gas Turbine" "Gas Turbine"
+Standardization Standardization
+"Machine learning model" "Machine Learning Methods"
+"Machine Learning Models" "Machine Learning Methods"
+"machine learning models" "Machine Learning Methods"
+"digital triplet" "Digital Triplet"
+"Digital Triplet" "Digital Triplet"
+Concept Concept
+industrial "Industrial Ai"
+"data-driven methods" "Data-Driven Method"
+"Physics-based modeling" "Physics-Based Models"
+"Physics-based model" "Physics-Based Models"
+"Social Media" "Social Media"
+Bridges Bridges
+Bridge Bridges
+middleware Middleware
+Real-time "Real Time"
+real-time "Real Time"
+"Mixed Reality (MR)" "Mixed Reality (Mr)"
+"Mining Industry" "Mining Industry"
+"Production control" "Production Control"
+"Smart maintenance" "Smart Maintenance"
+bibliometrics Bibliometric
+Biometrics Bibliometric
+biometrics Bibliometric
+Bibliometrics Bibliometric
+"Nuclear Power Plant" "Nuclear Power Plant"
+"Nuclear power plants" "Nuclear Power Plant"
+ecosystem Ecosystem
+"performance prediction" "Performance Prediction"
+"Oil and gas" "Oil And Gas"
+Production Production
+"physics-informed machine learning" "Physics-Informed Deep Learning"
+"Physics informed machine learning" "Physics-Informed Deep Learning"
+"Physics-informed machine learning" "Physics-Informed Deep Learning"
+"Feature extraction" "Feature Extraction"
+"computational intelligence" "Computational Intelligence"
+"Semantic interoperability" "Semantic Interoperability"
+"Semantic Interoperability" "Semantic Interoperability"
+Wireless Wireless
+"explainable artificial intelligence (XAI)" "Explainable Artificial Intelligence"
+"Explainable artificial intelligence" "Explainable Artificial Intelligence"
+"Open Access" "Open Access"
+"Higher Education" "Higher Education"
+"Higher education" "Higher Education"
+Environment Environment
+"Disaster Management" "Water Management"
+"Water management" "Water Management"
+"disaster management" "Water Management"
+"Disaster management" "Water Management"
+"Intelligent Systems" "Intelligent System"
+"intelligent SHM systems" "Intelligent System"
+"Intelligent system" "Intelligent System"
+"intelligent systems" "Intelligent System"
+"Intelligent systems" "Intelligent System"
+"Software Architecture" "Software Architecture"
+"software architecture" "Software Architecture"
+"Decision Tree" "Decision Trees"
+"Decision trees" "Decision Trees"
+"Mobile robots" "Mobile Robots"
+"Mobile Robots" "Mobile Robots"
+Engineering Engineering
+Marketing Marketing
+"virtual sensor" "Virtual Sensor"
+"Virtual Sensor" "Virtual Sensor"
+semantics Semantics
+"Optical networks" "Optical Networks"
+"Energy Systems" "Energy Systems"
+regression Regression
+Mobility Mobility
+"industrial applications" "Industry Applications"
+"Edge AI" "Edge Ai"
+"reference architecture" "Reference Architecture"
+"6G networks" "5G Network"
+"6G network" "5G Network"
+"6G Networks" "5G Network"
+"5G Network" "5G Network"
+"Collaborative robots" "Collaborative Robot"
+"demand forecasting" "Demand Forecasting"
+DES Devs
+"Enterprise Architecture" "Enterprise Architecture"
+"Cyber resilience" "Cyber Resilience"
+Characterisation Characterization
+"Process Mining" "Process Mining"
+"process mining" "Process Mining"
+"indoor positioning" "Indoor Positioning"
+"Smart applications" "Smart City Applications"
+"Smart Applications" "Smart City Applications"
+"Industrial Artificial Intelligence" "Industrial Artificial Intelligence"
+"Semantic Model" "Semantic Models"
+"Network Modeling" "Network Modeling"
+"Reconfigurable manufacturing systems" "Reconfigurable Manufacturing System (Rms)"
+"Reconfigurable manufacturing" "Reconfigurable Manufacturing System (Rms)"
+"probabilistic machine learning" "Probabilistic Machine Learning"
+"production systems" "Production System"
+concrete Concrete
+"Virtual worlds" "Virtual World"
+Sumo Sumo
+"Production Planning" "Production Planning"
+"data centre" "Data Center"
+maritime Maritime
+"Cyber-physical production systems" "Cyber-Physical Production System"
+Electrophysiology Electrophysiology
+"Energy storage system" "Energy Storage System"
+"Production scheduling" "Production Scheduling"
+"Intelligent sensing" "Intelligent Design"
+"type 2 diabetes" "Type 2 Diabetes"
+SoC Soc
+"Distributed computing" "Distributed Computing"
+"Task scheduling" "Task Scheduling"
+"Human factors" "Human Factor"
+"geographic information system" "Geographic Information Systems (Gis)"
+"Image Classification" "Image Classification"
+"Full life cycle" "Full Lifecycle"
+"Green manufacturing" "Lean Manufacturing"
+"Real-time data" "Real-Time Data"
+"Food processing" "Food Processing"
+Integrity Integrity
+Benchmarking Benchmark
+Estimation Estimation
+"diffusion models" "Diffusion Model"
+MaaS Mas
+Cyber-twin "Cyber Twin"
+"cyber twins" "Cyber Twin"
+"Demand response" "Demand Response"
+"Pharma 4.0" "Biopharma 4.0"
+"time-series forecasting" "Time Series Forecasting"
+"Cloud platform" "Cloud Platform"
+"mechanistic models" "Mechanistic Modelling"
+"clinical decision support" "Clinical Decision Support Systems"
+"Clinical decision support" "Clinical Decision Support Systems"
+"Laser-directed energy deposition" "Directed Energy Deposition"
+"Directed energy deposition" "Directed Energy Deposition"
+"conceptual framework" "Conceptual Framework"
+"6G mobile communication" "Mobile Communication"
+"Physics-informed neural networks" "Physics-Informed Neural Networks"
+"Physics-Informed Neural Networks" "Physics-Informed Neural Networks"
+"Physics-informed neural network" "Physics-Informed Neural Networks"
+"Physics-informed Neural Network" "Physics-Informed Neural Networks"
+"Physics-informed neural network (PINN)" "Physics-Informed Neural Networks"
+"software-defined networking" "Software-Defined Networking (Sdn)"
+"Temperature prediction" "Temperature Prediction"
+"intelligent fault diagnosis" "Intelligent Fault Diagnosis"
+Temperature Temperature
+"Inverse problem" "Inverse Problem"
+"Network Science" "Network Slicing"
+"network science" "Network Slicing"
+"Network slice" "Network Slicing"
+"sensor placement" "Sensor Placement"
+"Quality by design" "Quality By Design"
+"City digital twin" "City Digital Twins"
+Learning Q-Learning
+Metadata Metadata
+"air traffic management" "Traffic Management"
+"Maritime Industry" "Maritime Industry"
+intelligentization "Intelligent Optimization"
+"Software Testing" "Software Testing"
+"Hybrid system" "Hybrid System"
+"hybrid system" "Hybrid System"
+"channel modeling" "Channel Modeling"
+"Physics-informed ML" Physics-Informed
+"Incentive mechanism" "Incentive Mechanism"
+"virtual space" "Virtual Space"
+"Smart meters" "Smart Meter"
+"multiagent deep deterministic policy gradient (MADDPG)" "Deep Deterministic Policy Gradient (Ddpg)"
+"digital twin security" "Digital Twin City"
+Routing Routing
+"control systems" "Control Systems"
+"Control system" "Control Systems"
+"control system" "Control Systems"
+"carbon neutrality" "Carbon Neutrality"
+Operations Operations
+cryptography Cryptography
+"environment perception" "Environment Perception"
+Planning Planning
+wildfires Wildfire
+multiphysics Multiphysics
+"operations management" "Operations Management"
+"Fault monitoring" "Fault Monitoring"
+"Digital twin computing" "Digital Twin Computing"
+Microreactors Microreactor
+greenhouse Greenhouse
+"Radio Propagation Modeling" "Propagation Modeling"
+"multi-access edge computing" "Multi-Access Edge Computing (Mec)"
+"Digital Twin of an Organization" "Digital Twin Of Organization"
+"educational innovation" "Educational Innovation"
+"security management" "Security Management"
+scalability Scalability
+"dynamical systems" "Dynamic Systems"
+Service Services
+platform Platforms
+"Product development" "New Product Development"
+"Open Source" Open-Source
+"digital clone" "Digital Clone"
+"Physical model" "Physical Models"
+"physical model" "Physical Models"
+"Autonomous robots" "Autonomous Robots"
+"autonomous robots" "Autonomous Robots"
+Intralogistics Intralogistics
+"sensor fusion" "Sensor Fusion"
+"Image Analysis" "Image Analysis"
+"image analysis" "Image Analysis"
+"Distribution network" "Water Distribution Networks"
+navigation Aviation
+aircraft Aircraft
+"Virtual commissioning" "Virtual Commissioning"
+"network automation" "Network Automation"
+Network Networks
+"Smart warehouse" "Smart Warehouse"
+"data sharing" "Data Sharing"
+Latency Latency
+"digital ecosystems" "Digital Ecosystem"
+"Trustworthy AI" "Trustworthy Ai"
+"Inventory management" "Inventory Management"
+"root cause analysis" "Root Cause Analysis"
+design Design
+"Process planning" "Process Planning"
+"Industrial automation" "Industrial Automation"
+RTLS Tls
+"Embedded systems" "Embedded Systems"
+"Recommendation system" "Recommendation Systems"
+"Industrial robotics" "Industrial Robots"
+"In silico trials" "In Silico Trials"
+"Digital supply chain" "Digital Supply Chain"
+"optimal control" "Optimal Control"
+"Knowledge Engineering" "Knowledge Engineering"
+"design of experiments" "Design Of Experiments"
+"data pipeline" "Data Pipeline"
+"Smart energy" "Smart Energy"
+Software Software
+perception Perception
+"intelligent control systems" "Intelligent Control System"
